@@ -1,0 +1,286 @@
+{
+ "week": "2026-11-09",
+ "bankVersion": "2026-11-01-d26c5110",
+ "days": [
+  {
+   "day": 0,
+   "prompts": [
+    {
+     "id": "geo-state-capitals",
+     "cat": "geo",
+     "q": "A US state capital"
+    },
+    {
+     "id": "sci-atmosphere",
+     "cat": "sci",
+     "q": "A layer of Earth's atmosphere"
+    },
+    {
+     "id": "mtv-rocky",
+     "cat": "mtv",
+     "q": "A Rocky or Creed film"
+    },
+    {
+     "id": "hi-caesars",
+     "cat": "hi",
+     "q": "One of Suetonius's Twelve Caesars"
+    },
+    {
+     "id": "pc-playstation",
+     "cat": "pc",
+     "q": "A Sony PlayStation console (home or handheld)"
+    },
+    {
+     "id": "geo-oceania",
+     "cat": "geo",
+     "q": "A sovereign country in Oceania"
+    },
+    {
+     "id": "sp-sb-never",
+     "cat": "sp",
+     "q": "An NFL team that has never won the Super Bowl"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "prompts": [
+    {
+     "id": "sp-wc-winners",
+     "cat": "sp",
+     "q": "A country that has won the men's FIFA World Cup"
+    },
+    {
+     "id": "mtv-batman-actors",
+     "cat": "mtv",
+     "q": "An actor who played Batman in live action"
+    },
+    {
+     "id": "sci-elements",
+     "cat": "sci",
+     "q": "A chemical element"
+    },
+    {
+     "id": "sci-dwarf-planets",
+     "cat": "sci",
+     "q": "A dwarf planet recognized by the IAU"
+    },
+    {
+     "id": "hi-warsaw",
+     "cat": "hi",
+     "q": "A member of the Warsaw Pact"
+    },
+    {
+     "id": "pc-beyonce",
+     "cat": "pc",
+     "q": "A Beyoncé studio album"
+    },
+    {
+     "id": "geo-great-lakes",
+     "cat": "geo",
+     "q": "One of the Great Lakes"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "prompts": [
+    {
+     "id": "hi-nato-founders",
+     "cat": "hi",
+     "q": "A founding member of NATO (1949)"
+    },
+    {
+     "id": "pc-poke-types",
+     "cat": "pc",
+     "q": "A Pokémon type"
+    },
+    {
+     "id": "mtv-indy",
+     "cat": "mtv",
+     "q": "An Indiana Jones film"
+    },
+    {
+     "id": "sci-panthera",
+     "cat": "sci",
+     "q": "A species in the big-cat genus Panthera"
+    },
+    {
+     "id": "sp-test-cricket",
+     "cat": "sp",
+     "q": "A Test cricket nation"
+    },
+    {
+     "id": "pc-scooby",
+     "cat": "pc",
+     "q": "A member of Scooby-Doo's Mystery Inc."
+    },
+    {
+     "id": "geo-border-germany",
+     "cat": "geo",
+     "q": "A country that borders Germany"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "prompts": [
+    {
+     "id": "sp-winter-hosts",
+     "cat": "sp",
+     "q": "A country that has hosted the Winter Olympics"
+    },
+    {
+     "id": "hi-central-powers",
+     "cat": "hi",
+     "q": "One of the Central Powers in World War I"
+    },
+    {
+     "id": "pc-kardashian",
+     "cat": "pc",
+     "q": "A Kardashian or Jenner sibling (Kris Jenner's children)"
+    },
+    {
+     "id": "geo-europe",
+     "cat": "geo",
+     "q": "A country in Europe"
+    },
+    {
+     "id": "mtv-mi",
+     "cat": "mtv",
+     "q": "A Mission: Impossible film"
+    },
+    {
+     "id": "sci-vitamins",
+     "cat": "sci",
+     "q": "A vitamin"
+    },
+    {
+     "id": "sci-rovers",
+     "cat": "sci",
+     "q": "A rover that has driven on Mars"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "prompts": [
+    {
+     "id": "sp-wimbledon-men",
+     "cat": "sp",
+     "q": "A Wimbledon men's singles champion since 1990"
+    },
+    {
+     "id": "sci-moonwalkers",
+     "cat": "sci",
+     "q": "An astronaut who walked on the Moon"
+    },
+    {
+     "id": "sci-rainbow",
+     "cat": "sci",
+     "q": "A colour of the rainbow (ROYGBIV)"
+    },
+    {
+     "id": "geo-continents",
+     "cat": "geo",
+     "q": "One of the seven continents"
+    },
+    {
+     "id": "pc-chinese-zodiac",
+     "cat": "pc",
+     "q": "An animal of the Chinese zodiac"
+    },
+    {
+     "id": "mtv-bond-actors",
+     "cat": "mtv",
+     "q": "An actor who played James Bond on film"
+    },
+    {
+     "id": "hi-apostles",
+     "cat": "hi",
+     "q": "One of the Twelve Apostles (or Matthias)"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "prompts": [
+    {
+     "id": "pc-zodiac",
+     "cat": "pc",
+     "q": "A Western zodiac sign"
+    },
+    {
+     "id": "hi-henry-wives",
+     "cat": "hi",
+     "q": "A wife of Henry VIII"
+    },
+    {
+     "id": "sci-leg-bones",
+     "cat": "sci",
+     "q": "A bone of the human leg or foot"
+    },
+    {
+     "id": "mtv-animated-oscar",
+     "cat": "mtv",
+     "q": "A Best Animated Feature Oscar winner"
+    },
+    {
+     "id": "pc-clue-suspects",
+     "cat": "pc",
+     "q": "A suspect in the board game Clue (Cluedo)"
+    },
+    {
+     "id": "geo-australia",
+     "cat": "geo",
+     "q": "An Australian state or mainland territory"
+    },
+    {
+     "id": "sp-f1-champs",
+     "cat": "sp",
+     "q": "A Formula One World Drivers' Champion"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "prompts": [
+    {
+     "id": "sci-si-base",
+     "cat": "sci",
+     "q": "An SI base unit"
+    },
+    {
+     "id": "geo-sa-capitals",
+     "cat": "geo",
+     "q": "The capital city of a South American country"
+    },
+    {
+     "id": "hi-ussr",
+     "cat": "hi",
+     "q": "One of the 15 Soviet republics (today's country)"
+    },
+    {
+     "id": "sp-epl",
+     "cat": "sp",
+     "q": "A Premier League club (2025–26 season)"
+    },
+    {
+     "id": "sci-nobel",
+     "cat": "sci",
+     "q": "A Nobel Prize category"
+    },
+    {
+     "id": "pc-gta",
+     "cat": "pc",
+     "q": "A Grand Theft Auto game"
+    },
+    {
+     "id": "mtv-startrek",
+     "cat": "mtv",
+     "q": "A Star Trek TV series"
+    }
+   ]
+  }
+ ]
+}
