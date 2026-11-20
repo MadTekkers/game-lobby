@@ -6,6 +6,7 @@ import { ensurePlayer } from "../lib/player";
 import { fmtTime } from "../lib/daily";
 import { confetti, beep, playerColor } from "../lib/fx";
 import { FitText } from "../lib/FitText";
+import RoomChat from "../chat/RoomChat";
 import { supabase } from "../lib/supabase";
 
 type Group = { level: number; category: string; words: string[] };
@@ -142,6 +143,7 @@ function Connections({ idx, d, puzzle, room }: { idx: number; d: string; puzzle:
         </div></div>
       )}
       <Toast msg={toast} />
+      {room && <RoomChat room={room} />}
     </div>
   );
 }

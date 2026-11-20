@@ -6,6 +6,10 @@ import { ensurePlayer } from "../lib/player";
 import { fmtTime } from "../lib/daily";
 import { beep, confetti, bumpStreak, CAPS, playerColor } from "../lib/fx";
 import { useSharedBoard } from "../lib/shared";
+import RoomChat from "../chat/RoomChat";
+
+/** True when focus is in a text field (or the chat panel), so game shortcuts must not fire. */
+const isTypingTarget = (t: EventTarget | null) => t instanceof HTMLElement && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || !!t.closest(".chat-panel"));
 
 type S = { guesses: string[]; startedAt?: number; finishedAt?: number; won?: boolean };
 const MAX = 6;
@@ -64,7 +68,7 @@ function Wordle({ idx, answer: rawAnswer, room, coop }: { idx: number; answer: s
     if (/^[a-z]$/.test(k)) { beep("tap"); setCur((c) => (c.length < 5 ? c + k : c)); }
   }, [done, submit]);
   useEffect(() => {
-    const f = (e: KeyboardEvent) => { if (e.metaKey || e.ctrlKey || e.altKey) return; const k = e.key.toLowerCase(); press(k === "backspace" ? "back" : k); };
+    const f = (e: KeyboardEvent) => { if (e.metaKey || e.ctrlKey || e.altKey) return; if (isTypingTarget(e.target)) return; const k = e.key.toLowerCase(); press(k === "backspace" ? "back" : k); };
     window.addEventListener("keydown", f); return () => window.removeEventListener("keydown", f);
   }, [press]);
   useEffect(() => {
@@ -133,6 +137,7 @@ function Wordle({ idx, answer: rawAnswer, room, coop }: { idx: number; answer: s
         </div></div>
       )}
       <Toast msg={toast} />
+      {room && <RoomChat room={room} fab="top" />}
     </div>
   );
 }
