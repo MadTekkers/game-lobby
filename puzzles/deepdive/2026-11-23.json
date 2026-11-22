@@ -1,0 +1,286 @@
+{
+ "week": "2026-11-23",
+ "bankVersion": "2026-11-01-d26c5110",
+ "days": [
+  {
+   "day": 0,
+   "prompts": [
+    {
+     "id": "mtv-starwars",
+     "cat": "mtv",
+     "q": "A live-action Star Wars film"
+    },
+    {
+     "id": "sp-wc-hosts",
+     "cat": "sp",
+     "q": "A country that has hosted the men's FIFA World Cup"
+    },
+    {
+     "id": "sci-shuttles",
+     "cat": "sci",
+     "q": "A Space Shuttle orbiter"
+    },
+    {
+     "id": "sp-ballon-dor",
+     "cat": "sp",
+     "q": "A men's Ballon d'Or winner"
+    },
+    {
+     "id": "hi-rushmore",
+     "cat": "hi",
+     "q": "A president carved on Mount Rushmore"
+    },
+    {
+     "id": "pc-reindeer",
+     "cat": "pc",
+     "q": "One of Santa's reindeer"
+    },
+    {
+     "id": "geo-nyc",
+     "cat": "geo",
+     "q": "A borough of New York City"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "prompts": [
+    {
+     "id": "pc-taylor",
+     "cat": "pc",
+     "q": "A Taylor Swift studio album"
+    },
+    {
+     "id": "sci-halogens",
+     "cat": "sci",
+     "q": "A halogen"
+    },
+    {
+     "id": "mtv-princess",
+     "cat": "mtv",
+     "q": "An official Disney Princess"
+    },
+    {
+     "id": "sp-nfl",
+     "cat": "sp",
+     "q": "An NFL team"
+    },
+    {
+     "id": "mtv-friends",
+     "cat": "mtv",
+     "q": "One of the six main characters in Friends"
+    },
+    {
+     "id": "geo-stan",
+     "cat": "geo",
+     "q": "A country whose name ends in \"-stan\""
+    },
+    {
+     "id": "hi-greek-gods",
+     "cat": "hi",
+     "q": "A Greek Olympian god (including Hades and Hestia)"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "prompts": [
+    {
+     "id": "sp-nba",
+     "cat": "sp",
+     "q": "An NBA team"
+    },
+    {
+     "id": "mtv-best-picture",
+     "cat": "mtv",
+     "q": "A Best Picture Oscar winner"
+    },
+    {
+     "id": "hi-presidents",
+     "cat": "hi",
+     "q": "A President of the United States"
+    },
+    {
+     "id": "sci-galilean",
+     "cat": "sci",
+     "q": "A Galilean moon of Jupiter"
+    },
+    {
+     "id": "sci-periods",
+     "cat": "sci",
+     "q": "A geological period of the Phanerozoic eon"
+    },
+    {
+     "id": "pc-weasley",
+     "cat": "pc",
+     "q": "A Weasley in Harry Potter (Arthur and Molly's family)"
+    },
+    {
+     "id": "geo-canada",
+     "cat": "geo",
+     "q": "A Canadian province or territory"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "prompts": [
+    {
+     "id": "mtv-tarantino",
+     "cat": "mtv",
+     "q": "A film directed by Quentin Tarantino"
+    },
+    {
+     "id": "sci-rainbow",
+     "cat": "sci",
+     "q": "A colour of the rainbow (ROYGBIV)"
+    },
+    {
+     "id": "geo-arabian",
+     "cat": "geo",
+     "q": "A country on the Arabian Peninsula"
+    },
+    {
+     "id": "pc-nintendo",
+     "cat": "pc",
+     "q": "A Nintendo home console"
+    },
+    {
+     "id": "sp-tennis-slams",
+     "cat": "sp",
+     "q": "A tennis Grand Slam tournament"
+    },
+    {
+     "id": "hi-eec",
+     "cat": "hi",
+     "q": "A founding member of the European Economic Community (1957)"
+    },
+    {
+     "id": "sci-bears",
+     "cat": "sci",
+     "q": "A living species of bear"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "prompts": [
+    {
+     "id": "hi-german-chancellors",
+     "cat": "hi",
+     "q": "A Chancellor of (West) Germany since 1949"
+    },
+    {
+     "id": "hi-dynasties",
+     "cat": "hi",
+     "q": "A major Chinese imperial dynasty"
+    },
+    {
+     "id": "sp-positions",
+     "cat": "sp",
+     "q": "A fielding position in baseball"
+    },
+    {
+     "id": "pc-mj",
+     "cat": "pc",
+     "q": "A Michael Jackson solo studio album"
+    },
+    {
+     "id": "sci-pgm",
+     "cat": "sci",
+     "q": "A platinum-group metal"
+    },
+    {
+     "id": "mtv-jurassic",
+     "cat": "mtv",
+     "q": "A Jurassic Park or Jurassic World film"
+    },
+    {
+     "id": "geo-seasia",
+     "cat": "geo",
+     "q": "A country in Southeast Asia"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "prompts": [
+    {
+     "id": "geo-centralamerica",
+     "cat": "geo",
+     "q": "A country in Central America"
+    },
+    {
+     "id": "hi-uk-pms",
+     "cat": "hi",
+     "q": "A UK Prime Minister since 1900"
+    },
+    {
+     "id": "pc-beatles",
+     "cat": "pc",
+     "q": "A member of the Beatles (ever)"
+    },
+    {
+     "id": "pc-zodiac",
+     "cat": "pc",
+     "q": "A Western zodiac sign"
+    },
+    {
+     "id": "sp-f1-champs",
+     "cat": "sp",
+     "q": "A Formula One World Drivers' Champion"
+    },
+    {
+     "id": "mtv-middle-earth",
+     "cat": "mtv",
+     "q": "A Peter Jackson Middle-earth film"
+    },
+    {
+     "id": "sci-panthera",
+     "cat": "sci",
+     "q": "A species in the big-cat genus Panthera"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "prompts": [
+    {
+     "id": "mtv-mcu",
+     "cat": "mtv",
+     "q": "A Marvel Cinematic Universe film"
+    },
+    {
+     "id": "sp-nba-champs",
+     "cat": "sp",
+     "q": "An NBA franchise that has won the championship"
+    },
+    {
+     "id": "sp-chess",
+     "cat": "sp",
+     "q": "A chess piece"
+    },
+    {
+     "id": "hi-vp-to-pres",
+     "cat": "hi",
+     "q": "A US vice president who later became president"
+    },
+    {
+     "id": "pc-stones",
+     "cat": "pc",
+     "q": "A member of the Rolling Stones (ever)"
+    },
+    {
+     "id": "sci-vitamins",
+     "cat": "sci",
+     "q": "A vitamin"
+    },
+    {
+     "id": "geo-oceans",
+     "cat": "geo",
+     "q": "One of the world's five oceans"
+    }
+   ]
+  }
+ ]
+}
