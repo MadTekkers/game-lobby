@@ -1,0 +1,286 @@
+{
+ "week": "2026-11-30",
+ "bankVersion": "2026-11-01-d26c5110",
+ "days": [
+  {
+   "day": 0,
+   "prompts": [
+    {
+     "id": "geo-eu",
+     "cat": "geo",
+     "q": "A member state of the European Union"
+    },
+    {
+     "id": "sp-wimbledon-women",
+     "cat": "sp",
+     "q": "A Wimbledon women's singles champion since 1990"
+    },
+    {
+     "id": "sci-uranus-moons",
+     "cat": "sci",
+     "q": "One of the five major moons of Uranus"
+    },
+    {
+     "id": "hi-us-money",
+     "cat": "hi",
+     "q": "A person on a current US banknote"
+    },
+    {
+     "id": "pc-bts",
+     "cat": "pc",
+     "q": "A member of BTS"
+    },
+    {
+     "id": "mtv-bond",
+     "cat": "mtv",
+     "q": "A James Bond film"
+    },
+    {
+     "id": "mtv-fast",
+     "cat": "mtv",
+     "q": "A Fast & Furious film"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "prompts": [
+    {
+     "id": "geo-africa",
+     "cat": "geo",
+     "q": "A country in Africa"
+    },
+    {
+     "id": "hi-colonies",
+     "cat": "hi",
+     "q": "One of the original Thirteen Colonies"
+    },
+    {
+     "id": "mtv-pixar",
+     "cat": "mtv",
+     "q": "A Pixar feature film"
+    },
+    {
+     "id": "sci-clouds",
+     "cat": "sci",
+     "q": "One of the ten basic cloud types (genera)"
+    },
+    {
+     "id": "mtv-simpsons",
+     "cat": "mtv",
+     "q": "A member of the Simpson family"
+    },
+    {
+     "id": "sp-summer-hosts",
+     "cat": "sp",
+     "q": "A country that has hosted the Summer Olympics"
+    },
+    {
+     "id": "pc-starters",
+     "cat": "pc",
+     "q": "A starter Pokémon (any generation)"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "prompts": [
+    {
+     "id": "geo-border-brazil",
+     "cat": "geo",
+     "q": "A country that borders Brazil"
+    },
+    {
+     "id": "pc-monopoly",
+     "cat": "pc",
+     "q": "A space you can buy in Monopoly (US board)"
+    },
+    {
+     "id": "sci-penguins",
+     "cat": "sci",
+     "q": "A species of penguin"
+    },
+    {
+     "id": "geo-border-canada",
+     "cat": "geo",
+     "q": "A US state that borders Canada"
+    },
+    {
+     "id": "hi-royal-houses",
+     "cat": "hi",
+     "q": "A royal house that has ruled England or Britain"
+    },
+    {
+     "id": "mtv-startrek",
+     "cat": "mtv",
+     "q": "A Star Trek TV series"
+    },
+    {
+     "id": "sp-sb-winners",
+     "cat": "sp",
+     "q": "An NFL team that has won the Super Bowl"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "prompts": [
+    {
+     "id": "geo-asia",
+     "cat": "geo",
+     "q": "A country in Asia"
+    },
+    {
+     "id": "hi-roman-gods",
+     "cat": "hi",
+     "q": "One of the twelve major Roman gods (Dii Consentes)"
+    },
+    {
+     "id": "sci-noble",
+     "cat": "sci",
+     "q": "A noble gas"
+    },
+    {
+     "id": "pc-nintendo",
+     "cat": "pc",
+     "q": "A Nintendo home console"
+    },
+    {
+     "id": "hi-uk-pms",
+     "cat": "hi",
+     "q": "A UK Prime Minister since 1900"
+    },
+    {
+     "id": "sp-mlb",
+     "cat": "sp",
+     "q": "An MLB team"
+    },
+    {
+     "id": "mtv-batman-actors",
+     "cat": "mtv",
+     "q": "An actor who played Batman in live action"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "prompts": [
+    {
+     "id": "hi-died-office",
+     "cat": "hi",
+     "q": "A US president who died in office"
+    },
+    {
+     "id": "mtv-jurassic",
+     "cat": "mtv",
+     "q": "A Jurassic Park or Jurassic World film"
+    },
+    {
+     "id": "pc-poke-types",
+     "cat": "pc",
+     "q": "A Pokémon type"
+    },
+    {
+     "id": "sp-summer-cities",
+     "cat": "sp",
+     "q": "A city that has hosted the Summer Olympics"
+    },
+    {
+     "id": "sci-si-prefix",
+     "cat": "sci",
+     "q": "An SI metric prefix"
+    },
+    {
+     "id": "geo-mexico",
+     "cat": "geo",
+     "q": "A Mexican state (or Mexico City)"
+    },
+    {
+     "id": "sp-nhl",
+     "cat": "sp",
+     "q": "An NHL team"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "prompts": [
+    {
+     "id": "mtv-bond-actors",
+     "cat": "mtv",
+     "q": "An actor who played James Bond on film"
+    },
+    {
+     "id": "sci-planets",
+     "cat": "sci",
+     "q": "A planet in the Solar System"
+    },
+    {
+     "id": "sp-winter-hosts",
+     "cat": "sp",
+     "q": "A country that has hosted the Winter Olympics"
+    },
+    {
+     "id": "geo-equator",
+     "cat": "geo",
+     "q": "A country the Equator passes through"
+    },
+    {
+     "id": "mtv-nolan",
+     "cat": "mtv",
+     "q": "A film directed by Christopher Nolan"
+    },
+    {
+     "id": "hi-confederacy",
+     "cat": "hi",
+     "q": "A state that joined the Confederacy"
+    },
+    {
+     "id": "pc-gta",
+     "cat": "pc",
+     "q": "A Grand Theft Auto game"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "prompts": [
+    {
+     "id": "pc-bsb",
+     "cat": "pc",
+     "q": "A member of the Backstreet Boys"
+    },
+    {
+     "id": "hi-tudors",
+     "cat": "hi",
+     "q": "A Tudor monarch of England"
+    },
+    {
+     "id": "sp-six-nations",
+     "cat": "sp",
+     "q": "A Six Nations rugby team"
+    },
+    {
+     "id": "sci-apes",
+     "cat": "sci",
+     "q": "A great ape"
+    },
+    {
+     "id": "sp-test-cricket",
+     "cat": "sp",
+     "q": "A Test cricket nation"
+    },
+    {
+     "id": "mtv-princess",
+     "cat": "mtv",
+     "q": "An official Disney Princess"
+    },
+    {
+     "id": "geo-southamerica",
+     "cat": "geo",
+     "q": "A country in South America"
+    }
+   ]
+  }
+ ]
+}
