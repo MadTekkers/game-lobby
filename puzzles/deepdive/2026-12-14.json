@@ -1,0 +1,286 @@
+{
+ "week": "2026-12-14",
+ "bankVersion": "2026-11-01-d26c5110",
+ "days": [
+  {
+   "day": 0,
+   "prompts": [
+    {
+     "id": "pc-clue-weapons",
+     "cat": "pc",
+     "q": "A weapon in the board game Clue (Cluedo)"
+    },
+    {
+     "id": "mtv-hp",
+     "cat": "mtv",
+     "q": "A Harry Potter film"
+    },
+    {
+     "id": "mtv-got",
+     "cat": "mtv",
+     "q": "A Great House of Westeros (Game of Thrones)"
+    },
+    {
+     "id": "hi-french-presidents",
+     "cat": "hi",
+     "q": "A President of France's Fifth Republic"
+    },
+    {
+     "id": "geo-landlocked",
+     "cat": "geo",
+     "q": "A landlocked country"
+    },
+    {
+     "id": "sp-mls",
+     "cat": "sp",
+     "q": "A Major League Soccer club (2026)"
+    },
+    {
+     "id": "sci-alkali",
+     "cat": "sci",
+     "q": "An alkali metal"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "prompts": [
+    {
+     "id": "hi-wonders",
+     "cat": "hi",
+     "q": "One of the Seven Wonders of the Ancient World"
+    },
+    {
+     "id": "sp-ucl",
+     "cat": "sp",
+     "q": "A club that has won the European Cup / Champions League"
+    },
+    {
+     "id": "geo-border-germany",
+     "cat": "geo",
+     "q": "A country that borders Germany"
+    },
+    {
+     "id": "pc-madonna",
+     "cat": "pc",
+     "q": "A Madonna studio album"
+    },
+    {
+     "id": "mtv-best-actor",
+     "cat": "mtv",
+     "q": "A Best Actor Oscar winner (2000 ceremony onwards)"
+    },
+    {
+     "id": "sci-leg-bones",
+     "cat": "sci",
+     "q": "A bone of the human leg or foot"
+    },
+    {
+     "id": "hi-central-powers",
+     "cat": "hi",
+     "q": "One of the Central Powers in World War I"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "prompts": [
+    {
+     "id": "sci-rovers",
+     "cat": "sci",
+     "q": "A rover that has driven on Mars"
+    },
+    {
+     "id": "sp-positions",
+     "cat": "sp",
+     "q": "A fielding position in baseball"
+    },
+    {
+     "id": "pc-1d",
+     "cat": "pc",
+     "q": "A member of One Direction"
+    },
+    {
+     "id": "hi-unsc",
+     "cat": "hi",
+     "q": "A permanent member of the UN Security Council"
+    },
+    {
+     "id": "geo-border-russia",
+     "cat": "geo",
+     "q": "A country that borders Russia (by land)"
+    },
+    {
+     "id": "mtv-ghibli",
+     "cat": "mtv",
+     "q": "A Studio Ghibli film"
+    },
+    {
+     "id": "sp-wc-winners",
+     "cat": "sp",
+     "q": "A country that has won the men's FIFA World Cup"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "prompts": [
+    {
+     "id": "geo-europe-capitals",
+     "cat": "geo",
+     "q": "The capital city of a European country"
+    },
+    {
+     "id": "pc-avengers",
+     "cat": "pc",
+     "q": "One of the six original Avengers in the 2012 film"
+    },
+    {
+     "id": "sci-elements",
+     "cat": "sci",
+     "q": "A chemical element"
+    },
+    {
+     "id": "geo-caribbean",
+     "cat": "geo",
+     "q": "A sovereign island country in the Caribbean"
+    },
+    {
+     "id": "hi-warsaw",
+     "cat": "hi",
+     "q": "A member of the Warsaw Pact"
+    },
+    {
+     "id": "mtv-spielberg",
+     "cat": "mtv",
+     "q": "A feature film directed by Steven Spielberg"
+    },
+    {
+     "id": "sp-summer-cities",
+     "cat": "sp",
+     "q": "A city that has hosted the Summer Olympics"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "prompts": [
+    {
+     "id": "hi-uk-pms",
+     "cat": "hi",
+     "q": "A UK Prime Minister since 1900"
+    },
+    {
+     "id": "pc-dwarfs",
+     "cat": "pc",
+     "q": "One of Disney's Seven Dwarfs"
+    },
+    {
+     "id": "geo-danube",
+     "cat": "geo",
+     "q": "A country the Danube flows through"
+    },
+    {
+     "id": "sp-tennis-slams",
+     "cat": "sp",
+     "q": "A tennis Grand Slam tournament"
+    },
+    {
+     "id": "sci-apes",
+     "cat": "sci",
+     "q": "A great ape"
+    },
+    {
+     "id": "mtv-toystory",
+     "cat": "mtv",
+     "q": "A Toy Story film"
+    },
+    {
+     "id": "hi-ussr",
+     "cat": "hi",
+     "q": "One of the 15 Soviet republics (today's country)"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "prompts": [
+    {
+     "id": "mtv-mi",
+     "cat": "mtv",
+     "q": "A Mission: Impossible film"
+    },
+    {
+     "id": "hi-colonies",
+     "cat": "hi",
+     "q": "One of the original Thirteen Colonies"
+    },
+    {
+     "id": "pc-starters",
+     "cat": "pc",
+     "q": "A starter Pokémon (any generation)"
+    },
+    {
+     "id": "sci-noble",
+     "cat": "sci",
+     "q": "A noble gas"
+    },
+    {
+     "id": "sp-sb-winners",
+     "cat": "sp",
+     "q": "An NFL team that has won the Super Bowl"
+    },
+    {
+     "id": "mtv-jurassic",
+     "cat": "mtv",
+     "q": "A Jurassic Park or Jurassic World film"
+    },
+    {
+     "id": "geo-nordic",
+     "cat": "geo",
+     "q": "A Nordic country"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "prompts": [
+    {
+     "id": "sci-moonwalkers",
+     "cat": "sci",
+     "q": "An astronaut who walked on the Moon"
+    },
+    {
+     "id": "sci-halogens",
+     "cat": "sci",
+     "q": "A halogen"
+    },
+    {
+     "id": "geo-us-states",
+     "cat": "geo",
+     "q": "A US state"
+    },
+    {
+     "id": "pc-gta",
+     "cat": "pc",
+     "q": "A Grand Theft Auto game"
+    },
+    {
+     "id": "hi-dynasties",
+     "cat": "hi",
+     "q": "A major Chinese imperial dynasty"
+    },
+    {
+     "id": "mtv-fast",
+     "cat": "mtv",
+     "q": "A Fast & Furious film"
+    },
+    {
+     "id": "sp-sb-never",
+     "cat": "sp",
+     "q": "An NFL team that has never won the Super Bowl"
+    }
+   ]
+  }
+ ]
+}
